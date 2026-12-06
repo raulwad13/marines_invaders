@@ -21,7 +21,7 @@ El objetivo es mejorar mis conocimientos de Java, programación orientada a obje
 
 ## 🛠️ Tecnologías
 
-- Java 21
+- Java 25
 - Spring Boot
 - Spring Data JPA
 - MySQL
