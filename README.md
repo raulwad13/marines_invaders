@@ -1,6 +1,6 @@
 <div align="center">
 
-![Space Invaders]("C:\Users\Raul Awad\Downloads\banner.png")
+![Space Invaders]()
 
 # 👾 Space Invaders
 
