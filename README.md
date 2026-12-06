@@ -1,7 +1,6 @@
 <div align="center">
 
-![Space Invaders]()
-
+![Space Invaders](./banner.png)
 # 👾 Space Invaders
 
 **A classic arcade game built with Java & Spring Boot**
